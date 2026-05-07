@@ -1,7 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "Bash(tar -xvf design_package)"
+      "Bash(tar -xvf design_package)",
+      "Bash(python -c ' *)"
     ]
   }
 }
